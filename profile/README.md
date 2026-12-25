@@ -29,5 +29,5 @@ If DingDang Security or another product from this organization has helped you, y
 
 ### Contact
 
-- Website: https://github.com/DingDangStudio
+- Website: https://github.com/Ding-Dang-Studio
 - Email: him-dingdangstudio@outlook.com
